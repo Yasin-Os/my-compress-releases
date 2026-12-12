@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/Yasin-Os/my-compress-releases/main/dist/my-compress-v0.4.0-arm64-v8a.apk",
-  "sha256": "28f4a3c9db910e0257dddcd371bb6a26c33fe5357c951ea7b365b103c3c69a11",
-  "notes": "In-app self-update system with SHA-256 verification and zero-network toggle."
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/Yasin-Os/my-compress-releases/main/dist/my-compress-v0.5.0-arm64-v8a.apk",
+  "sha256": "a1bf9beb37d6c99677d2d6fb1a6e6efa7e34144e3804a452b611a5605dc26582",
+  "notes": "Renamed to My Compressor, full custom theme color builder with live preview, distinct cards everywhere, and super-fast 60fps release build with Baseline Profile."
 }
