@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "3.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/Yasin-Os/my-compress-releases/main/dist/my-compress-v3.1.0-arm64-v8a.apk",
-  "sha256": "97495ecf6e82a1e97a0fcae4cb8fc1433bbe9753f3f35d8180417bcc28fdbdc5",
-  "notes": "My Compressor v3.1.0"
+  "versionCode": 32,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/Yasin-Os/my-compress-releases/main/dist/my-compress-v3.2.0-arm64-v8a.apk",
+  "sha256": "20140f6e1ec713de5d30a7b3e63cb6576e1d53c5969da67ad2cd1d3270d42697",
+  "notes": "My Compressor v3.2.0"
 }
