@@ -159,6 +159,9 @@ h1{font-size:clamp(2.35rem,9vw,4.3rem);font-weight:800;margin:18px 0 16px}
 
 /* ===== sections ===== */
 section{padding:72px 0;scroll-margin-top:56px}
+.videoframe{max-width:880px;margin-inline:auto;padding:14px;border-radius:28px;background:linear-gradient(160deg,rgba(120,170,255,.1),rgba(120,170,255,.02));border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 40px 80px -40px rgba(0,0,0,.85)}
+.videoframe video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#020C09}
+
 .head{text-align:center;margin-bottom:40px}
 .head h2{font-size:clamp(1.8rem,6vw,2.7rem);font-weight:700;margin-bottom:10px}
 .head p{color:var(--muted);font-size:1.05rem}
@@ -336,6 +339,17 @@ footer .brand{justify-content:center;color:var(--text);margin-bottom:10px}
       <ul aria-hidden="true"><li>MozJPEG Photos</li><li>H.265 Video</li><li>4K Downscale</li><li>zstd Archives</li><li>Target Folder</li><li>7-Day Trash</li><li>On-Device</li><li>Free Forever</li></ul>
     </div>
   </div>
+
+  <section id="video">
+    <div class="wrap">
+      <div class="head reveal"><h2>ভিডিওতে দেখুন</h2><p>My Compressor প্রমো ভিডিও — মাত্র ২ মিনিটে পুরো অ্যাপ</p></div>
+      <div class="videoframe reveal">
+        <video controls preload="metadata" poster="promo-poster.jpg" playsinline>
+          <source src="promo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
 
   <section id="features">
     <div class="wrap">
